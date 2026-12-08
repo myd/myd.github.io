@@ -1,0 +1,74 @@
+# Experience on the About page, newest first.
+# logo: file name in assets/logos/ (SVG best, or transparent PNG). Leave "" for a monogram.
+# scale: nudges logo size (1 = normal; wide wordmarks ~0.9, square crests ~1.2).
+# logo_dark: optional dark-mode version (e.g. white logo).
+
+- org: Chan Zuckerberg Initiative · Learning Commons
+  years: "2025–2026"
+  role: Product Lead, Developer Experience · AI developer tools for edtech
+  logo: ""
+  scale: 1
+  logo_dark: ""
+
+- org: Chegg
+  years: "2021–2025"
+  role: Staff, then Principal Product Manager · Chegg Study and AI Homework Help
+  logo: ""
+  scale: 1
+  logo_dark: ""
+
+- org: STEP, The Hindu Group
+  years: "2019–2020"
+  role: Head of Product, interim CTO
+  logo: ""
+  scale: 1
+  logo_dark: ""
+
+- org: Gray Matters Capital
+  years: "2018–2019"
+  role: Senior Principal Product Consultant · edLABS accelerator, user research lab
+  logo: ""
+  scale: 1
+  logo_dark: ""
+
+- org: YoungCurrent
+  years: "2013–2019"
+  role: Founder & CEO
+  logo: ""
+  scale: 1
+  logo_dark: ""
+
+- org: VidyaNext
+  years: "2012–2013"
+  role: Senior Product Manager, interim Director of Product
+  logo: ""
+  scale: 1
+  logo_dark: ""
+
+- org: Microsoft Research India
+  years: "2012"
+  role: Research, Technology for Emerging Markets · product owner of VidWiki
+  logo: ""
+  scale: 1
+  logo_dark: ""
+
+- org: MIT Media Lab
+  years: "2011"
+  role: Research, Lifelong Kindergarten group (Scratch)
+  logo: ""
+  scale: 1
+  logo_dark: ""
+
+- org: Google & YouTube
+  years: "2005–2010"
+  role: AdWords operations → YouTube Product Specialist → Process Improvement Lead
+  logo: ""
+  scale: 1
+  logo_dark: ""
+
+- org: All India Radio
+  years: "2003–2005"
+  role: Producer, Yuvavani youth programming
+  logo: ""
+  scale: 1
+  logo_dark: ""

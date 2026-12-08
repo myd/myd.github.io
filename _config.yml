@@ -1,0 +1,36 @@
+# ------------------------------------------------------------
+# Site settings: edit these, then commit. GitHub Pages rebuilds.
+# ------------------------------------------------------------
+title: Mydhili Bayyapunedi
+tagline: Product leader building AI-powered learning products
+description: >-
+  Portfolio of Mydhili Bayyapunedi, a product leader with 15 years
+  building learning products across the US, India and Latin America.
+
+# Contact links. Leave a value empty ("") to hide it.
+email: ""            # TODO: add your email, e.g. you@example.com
+linkedin: "https://www.linkedin.com/in/mydhili"
+github: "https://github.com/myd"
+resume: ""           # TODO: put your PDF at assets/resume.pdf, then set: /assets/resume.pdf
+template_repo: "https://github.com/myd/myd.github.io"
+
+# Colour shown on hover.
+# Options: studio, fern, paper, moss, pop, tech, bauhaus, coastal, electric, earth, klein
+palette: studio        # everywhere not listed below (Talks, About)
+palettes:
+  intro: studio        # the intro and photo ring on the home page
+  work: fern           # Selected work, the Work page and case studies
+  building: paper      # Building now and the Building page
+
+# Navigation menu, in order.
+nav:
+  - { title: Work, url: /work/ }
+  - { title: About, url: /about/ }
+  - { title: Building, url: /building/ }
+  - { title: Talks & Publications, url: /talks/ }
+
+# Leave these as they are.
+baseurl: ""
+permalink: pretty
+markdown: kramdown
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

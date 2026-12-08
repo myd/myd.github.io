@@ -1,0 +1,26 @@
+<ul class="path">
+  {%- for e in include.items -%}
+  <li>
+    <div class="path-logo" style="--s: {{ e.scale | default: 1 }}">
+      {%- if e.logo != "" -%}
+        {%- assign light = '/assets/logos/' | append: e.logo -%}
+        {%- if e.logo_dark != "" -%}
+          {%- assign dark = '/assets/logos/' | append: e.logo_dark -%}
+          <picture>
+            <source srcset="{{ dark | relative_url }}" media="(prefers-color-scheme: dark)">
+            <img src="{{ light | relative_url }}" alt="{{ e.org }} logo" loading="lazy" class="has-dark">
+          </picture>
+        {%- else -%}
+          <img src="{{ light | relative_url }}" alt="{{ e.org }} logo" loading="lazy">
+        {%- endif -%}
+      {%- else -%}
+        <span class="monogram" aria-hidden="true">{{ e.org | slice: 0 }}</span>
+      {%- endif -%}
+    </div>
+    <div class="path-text">
+      <strong>{{ e.org }}</strong>
+      <span>{{ e.years }} · {{ e.role }}</span>
+    </div>
+  </li>
+  {%- endfor -%}
+</ul>

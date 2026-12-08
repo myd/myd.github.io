@@ -1,0 +1,37 @@
+# Case studies, in the order they appear on Home and Work.
+# url:    the case study page (a file in work/). Leave "" to show "Case study coming soon".
+# metric: one headline number shown on the right, with a short label.
+# featured: true → also shows on the home page (keep it to 3).
+
+- title: Taking AI Homework Help from zero to launch
+  company: Chegg
+  years: 2023–2024
+  summary: >-
+    Led the 0-to-1 launch of Chegg's AI-powered Homework Help, and built the
+    evaluation system that decided when it was good enough for students.
+  metric: "40%"
+  metric_label: lift in engagement per subscriber
+  url: /work/chegg-ai-homework-help/
+  featured: true
+
+- title: Launching a developer platform for AI in education
+  company: Chan Zuckerberg Initiative · Learning Commons
+  years: 2025–2026
+  summary: >-
+    Built the Developer Experience team and shipped Learning Commons'
+    developer platform from zero in under a year.
+  metric: "1,000"
+  metric_label: users within two months of launch
+  url: ""
+  featured: true
+
+- title: Turning a scheduling tool into STEP's flagship product
+  company: STEP, The Hindu Group
+  years: 2019–2020
+  summary: >-
+    Tested a self-serve tool for booking coaching sessions that grew into
+    STEP Coach, the product that carried STEP through the pandemic.
+  metric: "73%"
+  metric_label: higher B2B completion rates
+  url: ""
+  featured: true

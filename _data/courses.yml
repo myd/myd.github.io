@@ -1,0 +1,16 @@
+# Recent courses and certifications on the About page, newest first.
+# link: the credential or course page. credential: the ID (optional).
+
+- title: Advanced AI Product Leadership Certification
+  provider: Maven · AI Product Academy, with Dr. Marily Nika
+  date: Feb 2026
+  summary: Two weeks on AI product architecture, advanced evals, agentic AI and AI product strategy.
+  credential: CUFWpDNk
+  link: https://maven.com/wrap-up/4fb3411b
+
+- title: Building with the Claude API
+  provider: Anthropic Academy
+  date: Jan 2026
+  summary: Building on Claude through the API, covering prompt evaluation, tool use, retrieval, MCP and agent workflows.
+  credential: whx9af2m4tyy
+  link: https://anthropic.skilljar.com/claude-with-the-anthropic-api

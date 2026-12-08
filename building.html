@@ -1,0 +1,30 @@
+---
+layout: default
+title: Building
+permalink: /building/
+description: Side projects Mydhili Bayyapunedi is building with AI tools.
+---
+<h1>Building</h1>
+<p class="lede">Things I build on my own time, mostly with AI coding tools. They keep my product instincts honest: I'm the PM, the designer and the first user.</p>
+
+<ul class="cards" style="margin-top:2rem">
+  {% for item in site.data.building %}{% include building-card.html item=item %}{% endfor %}
+</ul>
+
+<section id="template" class="callout t1">
+  <h2>This site, as a template</h2>
+  <p>I wanted a portfolio that was free, looked good and didn't need a developer to update. So I built one with Claude Code on GitHub Pages, and you can use it for yours.</p>
+  <ul class="checks">
+    <li><strong>Free.</strong> Hosted on GitHub Pages, no subscription.</li>
+    <li><strong>Easy to update.</strong> Projects and talks are short lists in plain text files; edit them right on github.com.</li>
+    <li><strong>Built for PMs.</strong> Home, Building, Talks &amp; Writing and About pages, with room for case studies.</li>
+    <li><strong>Light and dark mode</strong>, and it works on phones.</li>
+  </ul>
+  {% if site.template_repo != "" %}
+  <a class="button" href="{{ site.template_repo }}">Get the template on GitHub →</a>
+  {% elsif site.email != "" %}
+  <a class="button" href="mailto:{{ site.email }}?subject=Portfolio%20template">Ask me for the template →</a>
+  {% else %}
+  <p class="fineprint">Template link coming soon.</p>
+  {% endif %}
+</section>

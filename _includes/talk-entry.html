@@ -1,0 +1,9 @@
+<li>
+  <div class="when">{{ include.item.year }}</div>
+  <div>
+    <span class="kind">{{ include.item.kind }}</span>
+    <h3>{% if include.item.link != "" %}<a href="{{ include.item.link }}">{{ include.item.title }}</a>{% else %}{{ include.item.title }}{% endif %}</h3>
+    <div>{{ include.item.venue }}{% if include.item.date != "" %}<span class="date"> · {{ include.item.date }}</span>{% endif %}</div>
+    {% if include.item.summary != "" %}<p>{{ include.item.summary }}</p>{% endif %}
+  </div>
+</li>

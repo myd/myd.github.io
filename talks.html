@@ -1,0 +1,12 @@
+---
+layout: default
+title: Talks, Writing & Publications
+permalink: /talks/
+description: Talks, panels and publications by Mydhili Bayyapunedi.
+---
+<h1>Talks, writing &amp; publications</h1>
+<p class="lede">Research papers, talks, panels and mentoring on product, edtech and learning.</p>
+
+<ul class="entries" style="margin-top:2rem">
+  {% for item in site.data.talks %}{% include talk-entry.html item=item %}{% endfor %}
+</ul>

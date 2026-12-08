@@ -1,0 +1,11 @@
+<li class="card">
+  {% if include.item.image and include.item.image != "" %}
+  {% assign shot = '/assets/img/building/' | append: include.item.image %}
+  <figure class="card-shot">
+    <img src="{{ shot | relative_url }}" alt="{{ include.item.image_alt | default: include.item.title }}" loading="lazy" decoding="async" width="640" height="400">
+  </figure>
+  {% endif %}
+  <h3>{% if include.item.link != "" %}<a href="{{ include.item.link }}">{{ include.item.title }}</a>{% else %}{{ include.item.title }}{% endif %}</h3>
+  <p>{{ include.item.summary }}</p>
+  <div class="meta"><span class="status">{{ include.item.status }}</span>{% for t in include.item.tools %} · {{ t }}{% endfor %}</div>
+</li>

@@ -1,0 +1,80 @@
+# Talks, writing and publications, newest first. To add one, copy a block.
+# kind:     Paper, Talk, Panelist, Moderator, Mentor, Article, Podcast ...
+# date:     shown under the venue (optional).
+# featured: true → also shows on the home page (keep it to 3).
+
+- year: 2020
+  kind: Panelist
+  title: Women in Product
+  venue: Product Leaders Forum
+  date: ""
+  summary: ""
+  link: ""
+  featured: false
+
+- year: 2019
+  kind: Paper
+  title: Meeting the English Language Learning Needs of the Indian Learner
+  venue: Proceedings of the MIT LINC 2019 Conference (EPiC Series in Education Science)
+  date: ""
+  summary: >-
+    With Pundi Sriram and Matt Wennersten. How STEP redesigned English
+    training for India's millennial learners, with learner outcomes
+    compared against a control group.
+  link: https://easychair.org/publications/paper/gVC7
+  featured: false
+
+- year: 2019
+  kind: Moderator
+  title: Innovating for the Emerging India
+  venue: Grace Hopper Celebration India
+  date: ""
+  summary: ""
+  link: ""
+  featured: false
+
+- year: 2014
+  kind: Paper
+  title: "VidWiki: Enabling the Crowd to Improve the Legibility of Online Educational Videos"
+  venue: "CSCW '14 · Proceedings of the 17th ACM Conference on Computer Supported Cooperative Work & Social Computing, pp. 1167–1175"
+  date: Feb 15, 2014
+  summary: >-
+    With Andrew Cross, Dilip Ravindran, Ed Cutrell and Bill Thies at Microsoft
+    Research India. A wiki-style platform where learners fix handwriting,
+    correct errors and translate the text in educational videos by overlaying
+    typeset content. I was the product owner, from hypothesis to v1.
+  link: https://doi.org/10.1145/2531602.2531670
+  featured: true
+
+- year: 2014
+  kind: Mentor
+  title: Designing for Creative Learning, DesignInnovation '14
+  venue: MIT Media Lab India Initiative · Mumbai
+  date: Jan 2014
+  summary: >-
+    Led about 50 participants through design thinking to build creative
+    learning tools for their own classrooms and products, and mentored
+    their projects through to a public showcase.
+  link: ""
+  featured: false
+
+- year: 2013
+  kind: Paper
+  title: "TypeRighting: Combining the Benefits of Handwriting and Typeface in Online Educational Videos"
+  venue: "CHI '13 · Proceedings of the SIGCHI Conference on Human Factors in Computing Systems"
+  date: May 25, 2013
+  summary: >-
+    With Andrew Cross, Ed Cutrell, Anant Agarwal and Bill Thies at Microsoft
+    Research India. Compares handwritten and typed lecture videos and proposes
+    a style that keeps the best of both.
+  link: https://doi.org/10.1145/2470654.2470766
+  featured: true
+
+- year: 2010
+  kind: Paper
+  title: Leveraging the Power of Participatory Culture for Awareness among Street Children
+  venue: Industrial Design Centre, IIT Bombay
+  date: Feb 2, 2010
+  summary: ""
+  link: ""
+  featured: true

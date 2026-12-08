@@ -1,0 +1,12 @@
+<a class="back" href="{{ '/work/' | relative_url }}">← All work</a>
+<header class="case-head">
+  <p class="label">{{ page.company }} · {{ page.years }}</p>
+  <h1>{{ page.title }}</h1>
+  <p class="lede">{{ page.lede }}</p>
+  <ul class="metrics">
+    {% for m in page.metrics %}<li><b>{{ m.value }}</b><span>{{ m.label }}</span></li>{% endfor %}
+  </ul>
+  <dl class="facts-grid">
+    {% for f in page.facts %}<div><dt>{{ f.label }}</dt><dd>{{ f.value }}</dd></div>{% endfor %}
+  </dl>
+</header>

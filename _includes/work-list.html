@@ -1,0 +1,18 @@
+<ul class="work-list">
+  {% for w in include.items %}
+  <li>
+    {% if w.url != "" %}<a class="work-item" href="{{ w.url | relative_url }}">{% else %}<div class="work-item">{% endif %}
+      <div>
+        <h3>{{ w.title }}</h3>
+        <p class="label where">{{ w.company }} · {{ w.years }}</p>
+        <p>{{ w.summary }}</p>
+      </div>
+      {% if w.url != "" %}
+      <div class="metric"><b>{{ w.metric }}</b><span>{{ w.metric_label }}</span></div>
+      {% else %}
+      <div class="soon">Case study coming soon</div>
+      {% endif %}
+    {% if w.url != "" %}</a>{% else %}</div>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
