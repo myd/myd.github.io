@@ -1,25 +1,26 @@
 ---
 layout: default
-title: Taking AI Homework Help from zero to launch
+title: Taking CheggMate, Chegg's AI tutor, from zero to launch
 permalink: /work/chegg-ai-homework-help/
-description: How Mydhili Bayyapunedi led the 0-to-1 launch of Chegg's AI-powered Homework Help.
+description: How Mydhili Bayyapunedi led the 0-to-1 launch of CheggMate, Chegg's AI tutor.
 company: Chegg
 years: 2023–2024
 lede: >-
-  Students paid Chegg for answers they could trust. I led the team that rebuilt
-  Homework Help around AI, and the evaluation system that decided when it was
-  good enough to put in front of them.
+  Led PMs across 7 product areas and about 80 people toward one learner outcome on CheggMate,
+  Chegg's AI tutor. I owned the overall tutor experience and the learner
+  outcome; each PM owned their area.
 metrics:
-  - { value: "40%", label: "lift in engagement per subscriber" }
-  - { value: "100K", label: "examples in our golden dataset" }
-  - { value: "50+", label: "people on the cross-functional team" }
-  - { value: "Jan 2024", label: "beta shipped to students, on time" }
+  - { value: "7", label: "product areas" }
+  - { value: "7", label: "product-area PMs" }
+  - { value: "~80", label: "people" }
+  - { value: "+40%", label: "engagement per subscriber in beta" }
 facts:
-  - { label: "Role", value: "Principal Product Manager, product lead" }
-  - { label: "Team", value: "Data science, engineering, learning design, UX research" }
+  - { label: "Role", value: "Principal Product Manager, product lead for CheggMate" }
+  - { label: "Team", value: "A core cross-functional team I built and led, plus 7 product areas whose PMs had a dotted-line report to me for CheggMate work" }
   - { label: "Partners", value: "Scale AI, Galileo" }
 ---
 {% include case-head.html %}
+{% include cheggmate-teams.html %}
 
 <div class="case-body" markdown="1">
 
@@ -37,7 +38,7 @@ In 2022 I introduced **Structured Answers**, which gave every expert answer a co
 
 ## What was needed
 
-Generative AI changed what students expected: an instant answer to any question. Chegg needed AI-powered Homework Help that was fast, without giving up the accuracy students were paying for.
+Generative AI changed what students expected: an instant answer to any question. Chegg needed CheggMate, its AI tutor, to be fast without giving up the accuracy students were paying for.
 
 That set the bar for the product: an AI answer had to meet a clear, measured quality standard before it reached a student.
 
@@ -47,8 +48,9 @@ That set the bar for the product: an AI answer had to meet a clear, measured qua
 
 ## Work I did
 
-- **Built the team.** Brought together 50+ data scientists, engineers, learning experience designers and researchers to build the alpha, then set the vision and roadmap for the beta from what we learned.
-- **Set up AI evaluations.** Started a four-person evaluations team: a data scientist, learning scientists and me.
+- **Led one team across many.** Assembled and led a 19-person core team (learning science, ML research, data analytics, content design, UX design and full-stack engineering) and aligned 7 product areas around it, about 80 people in all. The product-area PMs had a dotted-line report to me for CheggMate work; I wasn't their line manager. For the SME Team in India, I worked directly with its Director of PM, who shaped his team's roadmap. I owned the overall tutor experience and the learner outcome, and each PM owned their area.
+- **Set the direction.** Built the alpha, then set the vision and roadmap for the beta from what we learned. Hired and coached PMs across the US, Israel and India.
+- **Set up AI evaluations.** Built and led a 4-person AI evaluations team: a data scientist, learning scientists and me.
 - **Defined "good."** Co-wrote the rubric for judging AI answers on accuracy, relevance, length and structure.
 - **Built the golden dataset.** Worked with subject experts in India to create 100,000 examples, used both to fine-tune and to score Chegg's small language models.
 - **Made quality the launch gate.** Set pass criteria with Scale AI and ran weekly readouts. The beta shipped only after the models passed, then went to general availability.
@@ -60,8 +62,8 @@ That set the bar for the product: an AI answer had to meet a clear, measured qua
 
 ## What changed
 
-- The AI Homework Help beta reached students on time, in January 2024.
-- Engagement per subscriber rose **40%**.
+- The CheggMate beta reached students on time, in January 2024.
+- Engagement per subscriber rose **40%** in beta.
 - The rubric, golden dataset and pass criteria became the way Chegg judged AI answer quality.
 
 </section>

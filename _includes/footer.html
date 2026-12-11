@@ -1,6 +1,6 @@
 <footer class="site-footer">
   <div class="wrap footer-inner">
-    {% include contact.html %}
+    {% unless page.url == "/" %}{% include contact.html %}{% endunless %}
     <p class="fineprint">Built with Claude Code · Hosted on GitHub Pages</p>
   </div>
 </footer>

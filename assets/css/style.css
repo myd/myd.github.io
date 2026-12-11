@@ -309,3 +309,45 @@ main.wrap { padding-top: 4.5rem; padding-bottom: 5rem; }
 @media print { .card-shot img { filter: none; } }
 /* Home page shows talks in brief; the full page keeps the summaries */
 section.t3 .entries p { display: none; }
+
+/* ---------- "One tutor, many teams" (CheggMate case study) ----------
+   Chegg orange #EB7100. Dark text on orange (white on it fails contrast).
+   Solid lines = core team; dotted = product areas: meaning is in the line style. */
+.teams { --chegg: #EB7100; --chegg-line: #C25E00; --chegg-wash: #FDF1E6;
+  margin: 3rem 0 0; padding: 0 0 2.25rem; border-bottom: 1px solid var(--line); }
+.teams > .label { margin-bottom: 1.25rem; }
+.teams-svg { display: block; width: 100%; height: auto; font-family: var(--font); overflow: visible; }
+.teams-svg text { text-anchor: middle; fill: var(--ink); font-size: 15px; }
+.teams-svg .ring-inner, .teams-svg .spoke { fill: none; stroke: var(--chegg-line); stroke-width: 1.6; }
+.teams-svg .ring-outer { fill: none; stroke: var(--muted); stroke-width: 1.6; stroke-dasharray: 1 6; stroke-linecap: round; }
+.teams-svg .node rect { fill: var(--bg); stroke-width: 1.5; }
+.teams-svg .node.core rect { stroke: var(--chegg-line); fill: var(--chegg-wash); }
+.teams-svg .node.core text { fill: #1a1a1a; }
+.teams-svg .node.squad rect { stroke: var(--muted); stroke-dasharray: 1 5; stroke-linecap: round; stroke-width: 1.8; }
+.teams-svg .sq-name { font-weight: 600; }
+.teams-svg .sq-sub { fill: var(--muted); font-size: 13px; }
+.teams-svg .center rect { fill: var(--ink); }
+.teams-svg .center text { fill: var(--bg); }
+.teams-svg .c-label { font-size: 11px; letter-spacing: .12em; }
+.teams-svg .c-main { font-size: 16px; font-weight: 600; }
+.teams-svg .lead rect { fill: var(--chegg); stroke: var(--bg); stroke-width: 3; filter: drop-shadow(0 3px 6px rgba(0,0,0,.25)); }
+.teams-svg .lead text { font-size: 17px; font-weight: 700; fill: #1a1a1a; }
+.teams figcaption { margin-top: 1.5rem; font-size: .92rem; color: var(--muted); }
+.teams-legend { display: flex; flex-wrap: wrap; gap: .4rem 1.75rem; margin-bottom: .6rem; color: var(--ink); }
+.teams-legend > span { display: inline-flex; align-items: center; gap: .55rem; }
+.key { width: 32px; height: 8px; flex: none; overflow: visible; }
+.key line { stroke: var(--chegg-line); stroke-width: 2; }
+.key.dotted line { stroke: var(--muted); stroke-dasharray: 1 5; stroke-linecap: round; stroke-width: 2.4; }
+.teams-lists { display: none; }
+@media (max-width: 47.99rem) {
+  .teams-svg { display: none; }
+  .teams-lists { display: grid; gap: 1.75rem; }
+  .teams-center { margin: 0; padding: 1rem 1.1rem; background: var(--ink); color: var(--bg); font-weight: 600; line-height: 1.4; }
+  .teams-center .label { display: block; color: inherit; opacity: .8; margin: 0 0 .35rem; font-size: .7rem; }
+  .teams-lead { display: table; margin-top: .8rem; padding: .35rem .9rem; background: var(--chegg); color: #1a1a1a; border-radius: 999px; font-size: .95rem; font-weight: 700; }
+  .teams-col h3 { display: flex; align-items: center; gap: .6rem; margin: 0 0 .25rem; }
+  .teams-col > p { font-size: .9rem; margin: 0 0 .6rem; }
+  .teams-col ul { list-style: none; margin: 0; padding: 0; }
+  .teams-col li { padding: .55rem 0 .55rem .9rem; border-left: 3px solid var(--chegg-line); border-bottom: 1px solid var(--line); }
+  .teams-col.squads li { border-left: 2px dotted var(--muted); }
+}

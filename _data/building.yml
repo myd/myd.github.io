@@ -35,14 +35,3 @@
   tools: [Claude, Notion, Libby]
   link: ""
   featured: true
-
-- title: YoungCurrent 1.0
-  summary: >-
-    My first startup: a daily news service for students, with five or six
-    articles at every reading level each day from an editorial team of one.
-    Ran in English and Spanish, with Start-Up Chile, Google Launchpad and
-    NASSCOM 10,000 Startups behind it.
-  status: Shipped · 2013–2019
-  tools: [Founder & CEO]
-  link: ""
-  featured: true

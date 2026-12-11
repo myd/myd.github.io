@@ -1,16 +1,18 @@
 # Case studies, in the order they appear on Home and Work.
-# url:    the case study page (a file in work/). Leave "" to show "Case study coming soon".
+# url:    the case study page (a file in work/). Leave "" to show the note below instead.
+# note:   shown when there's no case study (default: "Case study coming soon").
 # metric: one headline number shown on the right, with a short label.
 # featured: true → also shows on the home page (keep it to 3).
 
-- title: Taking AI Homework Help from zero to launch
+- title: Taking CheggMate, Chegg's AI tutor, from zero to launch
   company: Chegg
   years: 2023–2024
   summary: >-
-    Led the 0-to-1 launch of Chegg's AI-powered Homework Help, and built the
-    evaluation system that decided when it was good enough for students.
-  metric: "40%"
-  metric_label: lift in engagement per subscriber
+    Led PMs across 7 product areas and about 80 people toward one learner outcome on
+    CheggMate, Chegg's AI tutor. Hired and coached PMs across the US, Israel
+    and India; built and led a 4-person AI evaluations team.
+  metric: "+40%"
+  metric_label: engagement per subscriber in beta
   url: /work/chegg-ai-homework-help/
   featured: true
 
@@ -18,8 +20,9 @@
   company: Chan Zuckerberg Initiative · Learning Commons
   years: 2025–2026
   summary: >-
-    Built the Developer Experience team and shipped Learning Commons'
-    developer platform from zero in under a year.
+    Built and led an 8-person Developer Experience team (design, research,
+    engineering, technical writing) and shipped the developer platform from
+    zero in under a year.
   metric: "1,000"
   metric_label: users within two months of launch
   url: ""
@@ -29,9 +32,24 @@
   company: STEP, The Hindu Group
   years: 2019–2020
   summary: >-
-    Tested a self-serve tool for booking coaching sessions that grew into
-    STEP Coach, the product that carried STEP through the pandemic.
+    Built and managed STEP's first product team (2 PMs, 3 designers) and
+    served as interim CTO over 9 engineers. Tested a self-serve tool for
+    booking coaching sessions that grew into STEP Coach, the product that
+    carried STEP through the pandemic.
   metric: "73%"
   metric_label: higher B2B completion rates
   url: ""
+  featured: true
+
+- title: Founding a daily news service for young readers
+  company: YoungCurrent · Founder & CEO
+  years: 2013–2017
+  summary: >-
+    Daily news for students at their reading level, for parents and teachers
+    in the US and Chile. Built and led a globally distributed team, including
+    hiring a CMO to lead B2B sales.
+  metric: ""
+  metric_label: ""
+  url: ""
+  note: Past venture
   featured: true

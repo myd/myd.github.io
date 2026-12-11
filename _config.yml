@@ -4,8 +4,9 @@
 title: Mydhili Bayyapunedi
 tagline: Product leader building AI-powered learning products
 description: >-
-  Portfolio of Mydhili Bayyapunedi, a product leader with 15 years
-  building learning products across the US, India and Latin America.
+  Portfolio of Mydhili Bayyapunedi, a product leader with 16 years in EdTech
+  and 21 years in consumer tech, building learning products across the US,
+  India and Latin America.
 
 # Contact links. Leave a value empty ("") to hide it.
 email: ""            # TODO: add your email, e.g. you@example.com
@@ -19,15 +20,15 @@ template_repo: "https://github.com/myd/myd.github.io"
 palette: studio        # everywhere not listed below (Talks, About)
 palettes:
   intro: studio        # the intro and photo ring on the home page
-  work: fern           # Selected work, the Work page and case studies
-  building: paper      # Building now and the Building page
+  work: moss           # Work highlights, the Work page and case studies
+  building: paper      # Built while off the clock, on Home and the Building page
 
 # Navigation menu, in order.
 nav:
-  - { title: Work, url: /work/ }
   - { title: About, url: /about/ }
-  - { title: Building, url: /building/ }
-  - { title: Talks & Publications, url: /talks/ }
+  - { title: Work, url: /work/ }
+  - { title: Off the clock, url: /building/ }
+  - { title: Talks and Writing, url: /talks/ }
 
 # Leave these as they are.
 baseurl: ""

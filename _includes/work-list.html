@@ -10,7 +10,7 @@
       {% if w.url != "" %}
       <div class="metric"><b>{{ w.metric }}</b><span>{{ w.metric_label }}</span></div>
       {% else %}
-      <div class="soon">Case study coming soon</div>
+      <div class="soon">{{ w.note | default: "Case study coming soon" }}</div>
       {% endif %}
     {% if w.url != "" %}</a>{% else %}</div>{% endif %}
   </li>
