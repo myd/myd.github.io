@@ -11,7 +11,7 @@ lede: >-
   outcome; each PM owned their area.
 metrics:
   - { value: "7", label: "product areas" }
-  - { value: "7", label: "product-area PMs" }
+  - { value: "8", label: "PMs across product areas" }
   - { value: "~80", label: "people" }
   - { value: "+40%", label: "engagement per subscriber in beta" }
 facts:
