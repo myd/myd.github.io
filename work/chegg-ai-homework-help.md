@@ -4,7 +4,7 @@ title: Taking CheggMate, Chegg's AI tutor, from zero to launch
 permalink: /work/chegg-ai-homework-help/
 description: How Mydhili Bayyapunedi led the 0-to-1 launch of CheggMate, Chegg's AI tutor.
 company: Chegg
-years: 2023–2024
+years: 2021–2024
 lede: >-
   Led PMs across 7 product areas and about 80 people toward one learner outcome on CheggMate,
   Chegg's AI tutor. I owned the overall tutor experience and the learner
@@ -48,8 +48,9 @@ That set the bar for the product: an AI answer had to meet a clear, measured qua
 
 ## Work I did
 
-- **Led one team across many.** Assembled and led a 19-person core team (learning science, ML research, data analytics, content design, UX design and full-stack engineering) and aligned 7 product areas around it, about 80 people in all. The product-area PMs had a dotted-line report to me for CheggMate work; I wasn't their line manager. For the SME Team in India, I worked directly with its Director of PM, who shaped his team's roadmap. I owned the overall tutor experience and the learner outcome, and each PM owned their area.
+- **Led one team across many.** Assembled and led a 21-person core team (learning science, ML research, data analytics, content design, UX design, UX research and full-stack engineering) and aligned 7 product areas around it, about 80 people in all. The product-area PMs had a dotted-line report to me for CheggMate work; I wasn't their line manager. For the SME Team in India, I worked directly with its Director of PM, who shaped his team's roadmap. I owned the overall tutor experience and the learner outcome, and each PM owned their area.
 - **Set the direction.** Built the alpha, then set the vision and roadmap for the beta from what we learned. Hired and coached PMs across the US, Israel and India.
+- **Listened to students every week.** My 2 UX researchers ran weekly interviews with a group of alpha users, then with a group of beta users, who also kept daily diaries of how they used the tutor.
 - **Set up AI evaluations.** Built and led a 4-person AI evaluations team: a data scientist, learning scientists and me.
 - **Defined "good."** Co-wrote the rubric for judging AI answers on accuracy, relevance, length and structure.
 - **Built the golden dataset.** Worked with subject experts in India to create 100,000 examples, used both to fine-tune and to score Chegg's small language models.
@@ -60,10 +61,25 @@ That set the bar for the product: an AI answer had to meet a clear, measured qua
 
 <section markdown="1">
 
+## What we learned
+
+In weekly interviews and diaries, beta students compared CheggMate to ChatGPT. A general chatbot was already free, so being another one wasn't enough. We turned CheggMate into a subject-specific tutor built on learning science:
+
+- **It teaches one step at a time.** We trained the model on the Structured Answers format I built in 2022, so it tutors in the same clear steps.
+- **It checks understanding before moving on.** The tutor pauses before the next step and asks the student to answer, or show they understand, the current one.
+- **It chooses what comes next.** In one experiment, students rated their confidence after finishing a homework problem. Based on their answer, the tutor offered practice questions or moved them on to the next recommended questions in their curriculum.
+
+The lesson I took from it: the model is not the tutor. The teaching lives in the design around the model.
+
+</section>
+
+<section markdown="1">
+
 ## What changed
 
 - The CheggMate beta reached students on time, in January 2024.
 - Engagement per subscriber rose **40%** in beta.
+- Answer quality improved, as rated by Chegg's subject-matter experts in our quality reviews with Scale AI.
 - The rubric, golden dataset and pass criteria became the way Chegg judged AI answer quality.
 
 </section>
