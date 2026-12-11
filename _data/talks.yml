@@ -15,7 +15,7 @@
 - year: 2019
   kind: Paper
   title: Meeting the English Language Learning Needs of the Indian Learner
-  venue: Proceedings of the MIT LINC 2019 Conference (EPiC Series in Education Science)
+  venue: Proceedings of the MIT LINC 2019 Conference · EPiC Series in Education Science, Vol. 3, pp. 12–19
   date: ""
   summary: >-
     With Pundi Sriram and Matt Wennersten. How STEP redesigned English
@@ -31,6 +31,29 @@
   date: ""
   summary: ""
   link: ""
+  featured: false
+
+- year: 2015
+  kind: Press
+  title: "Harvard graduate's YoungCurrent helps make news an interesting affair for kids"
+  venue: YourStory
+  date: May 6, 2015
+  summary: >-
+    A profile of YoungCurrent: child-friendly news from about 15 publishers,
+    matched to each child's reading level, with vocabulary help and weekly
+    progress reports.
+  link: https://yourstory.com/2015/05/youngcurrent-child-news-reader
+  featured: false
+
+- year: 2015
+  kind: Press
+  title: "All the News That's Fit to Read"
+  venue: Harvard Ed. Magazine
+  date: Jan 9, 2015
+  summary: >-
+    How YoungCurrent began, what it offers readers aged 8 to 16, and the
+    Start-Up Chile support behind it.
+  link: https://www.gse.harvard.edu/ideas/ed-magazine/15/01/all-news-thats-fit-read
   featured: false
 
 - year: 2014
@@ -69,6 +92,28 @@
     a style that keeps the best of both.
   link: https://doi.org/10.1145/2470654.2470766
   featured: true
+
+- year: 2013
+  kind: Video
+  title: "VidWiki: Demo"
+  venue: Microsoft Research
+  date: Jan 14, 2013
+  summary: >-
+    A short demo of VidWiki, the product I owned at Microsoft Research India:
+    a learner adds typed notes over a Khan Academy video.
+  link: https://www.microsoft.com/en-us/research/video/vidwiki-demo/
+  featured: false
+
+- year: 2011
+  kind: Press
+  title: "Mydhili Bayyapunedi, TIE'11: Designing Experiences"
+  venue: Harvard Graduate School of Education News
+  date: May 17, 2011
+  summary: >-
+    A graduation profile on designing learning around children's needs and
+    interests, and the Intellectual Contribution/Faculty Tribute Award.
+  link: https://www.gse.harvard.edu/ideas/news/11/05/mydhili-bayyapunedi-tie11-designing-experiences
+  featured: false
 
 - year: 2010
   kind: Paper

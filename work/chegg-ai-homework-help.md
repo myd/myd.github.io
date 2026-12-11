@@ -30,7 +30,7 @@ facts:
 
 Chegg Study, made up of Homework Help and Textbook Solutions, is Chegg's core subscription: a business with $205M in quarterly revenue. Students post a question and get a step-by-step answer from a subject expert.
 
-In 2022 I introduced **Structured Answers**, which gave every expert answer a consistent shape. It improved search click-through and answer quality, and it gave Chegg the structured content an AI product would later need. In 2023, rapid experimentation on the expert experience added 2.3 million questions from students.
+In 2022 I introduced **Structured Answers**, which gave every expert answer a consistent shape. Experts used it as [Check My Structure](https://qnasupport.cheggindia.com/portal/en/kb/articles/check-my-structure), a guide in Chegg's authoring tool that scores a solution's structure before it can be submitted. It improved search click-through and answer quality, and it gave Chegg the structured content an AI product would later need. In 2023, rapid experimentation on the expert experience added 2.3 million questions from students.
 
 </section>
 
@@ -81,6 +81,22 @@ The lesson I took from it: the model is not the tutor. The teaching lives in the
 - Engagement per subscriber rose **40%** in beta.
 - Answer quality improved, as rated by Chegg's subject-matter experts in our quality reviews with Scale AI.
 - The rubric, golden dataset and pass criteria became the way Chegg judged AI answer quality.
+
+</section>
+
+<section markdown="1">
+
+## Reflection
+
+My best insights came from reading anonymized conversations between students and the tutor. It worked so well that we made it a team practice: each of us read randomly picked transcripts and brought them to a meeting, where we discussed where the tutor shone and where it fell short. In early 2023, those transcripts showed us what students were really bringing to the tutor, from homework to mental health. That taught us to read the question at every turn and engage the right model to handle it.
+
+</section>
+
+<section markdown="1">
+
+## In the press
+
+- [Chegg announces CheggMate, the new AI companion, built with GPT-4](https://investor.chegg.com/Press-Releases/press-release-details/2023/Chegg-announces-CheggMate-the-new-AI-companion-built-with-GPT-4/default.aspx), Chegg press release, April 17, 2023
 
 </section>
 

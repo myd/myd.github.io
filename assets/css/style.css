@@ -85,6 +85,9 @@ main.wrap { padding-top: 4.5rem; padding-bottom: 5rem; }
 .work-item .metric b { display: block; font-size: 2rem; font-weight: 500; letter-spacing: -0.03em; line-height: 1; }
 .work-item .metric span { font-size: .78rem; color: var(--muted); }
 .work-item .soon { font-size: .78rem; color: var(--muted); align-self: center; }
+/* Keep the metric column narrow so its label wraps instead of squeezing the company line. */
+.work-item .metric { max-width: 11rem; }
+.work-item .metric span { display: block; margin-top: .3rem; line-height: 1.35; }
 @media (max-width: 34rem) {
   .work-item { grid-template-columns: 1fr; }
   .work-item .metric { text-align: left; margin-top: .75rem; }
@@ -351,3 +354,124 @@ section.t3 .entries p { display: none; }
   .teams-col li { padding: .55rem 0 .55rem .9rem; border-left: 3px solid var(--chegg-line); border-bottom: 1px solid var(--line); }
   .teams-col.squads li { border-left: 2px dotted var(--muted); }
 }
+
+/* ---------- CZI figures: Learning Commons green (#177A4D), gated brown (#672808) ---------- */
+.teams.lc { --chegg: #177A4D; --chegg-line: #177A4D; --chegg-wash: #EAF4EE; }
+.teams.lc .lead text { fill: #fff; }
+.teams.lc .teams-lead { color: #fff; }
+.fig { --lc: #177A4D; --lc-wash: #EAF4EE; --gate: #672808; --gate-wash: #FFEEE5;
+  margin: 3rem 0 0; padding: 0 0 2.25rem; border-bottom: 1px solid var(--line); }
+.fig > .label { margin-bottom: 1.25rem; }
+.fig figcaption { margin-top: 1.5rem; font-size: .92rem; color: var(--muted); }
+.mkt-svg { display: block; width: 100%; height: auto; font-family: var(--font); }
+.mkt-svg text { text-anchor: middle; fill: var(--ink); }
+.mkt-svg .side rect { fill: var(--bg); stroke: var(--ink); stroke-width: 1.5; }
+.mkt-svg .side-title { font-size: 16px; font-weight: 700; }
+.mkt-svg .side-sub { font-size: 13px; fill: var(--muted); }
+.mkt-svg .frame rect { fill: none; stroke: var(--line); stroke-width: 1.5; }
+.mkt-svg .frame-label { font-size: 11px; letter-spacing: .12em; fill: var(--muted); }
+.mkt-svg .lane.open rect { fill: var(--lc-wash); stroke: var(--lc); stroke-width: 1.5; }
+.mkt-svg .lane.open text { font-size: 15px; font-weight: 700; fill: #0f4f32; }
+.mkt-svg .lane-label { font-size: 13px; font-weight: 700; fill: var(--gate); }
+.mkt-svg .step rect { fill: var(--gate-wash); stroke: var(--gate); stroke-width: 1.5; }
+.mkt-svg .step-n { font-size: 10px; letter-spacing: .12em; fill: var(--gate); }
+.mkt-svg .step-l { font-size: 14px; font-weight: 700; fill: #1a1a1a; }
+.mkt-svg .step-link, .mkt-svg .admin-link { stroke: var(--gate); stroke-width: 1.5; }
+.mkt-svg .admin-link { stroke-dasharray: 3 4; }
+.mkt-svg .status-note { font-size: 13px; fill: var(--muted); }
+.mkt-svg .admin rect { fill: var(--ink); }
+.mkt-svg .admin-title { font-size: 15px; font-weight: 700; fill: var(--bg); }
+.mkt-svg .admin-sub { font-size: 13px; fill: var(--bg); opacity: .85; }
+.mkt-svg .flow { fill: none; stroke-width: 2; }
+.mkt-svg .open-flow { stroke: var(--lc); }
+.mkt-svg .gated-flow { stroke: var(--gate); stroke-dasharray: 6 5; }
+.mkt-svg #mkt-arrow path { fill: var(--gate); }
+.mkt-svg #mkt-arrow-g path { fill: var(--lc); }
+.key.open line { stroke: var(--lc, #177A4D); }
+.key.gated line { stroke: var(--gate, #672808); stroke-dasharray: 6 5; }
+.fig-lists { display: none; }
+@media (max-width: 47.99rem) {
+  .mkt-svg { display: none; }
+  .fig-lists { display: grid; gap: 1rem; }
+  .fig-col { padding: .9rem 1rem; border: 1.5px solid var(--line); border-radius: 10px; }
+  .fig-col h3 { display: flex; align-items: center; gap: .6rem; margin: 0 0 .3rem; font-size: 1rem; }
+  .fig-col p { margin: 0; font-size: .9rem; }
+  .fig-col.gated { border-color: var(--gate); background: var(--gate-wash); }
+  .fig-col.gated ol { margin: .6rem 0 0; padding-left: 1.2rem; font-size: .92rem; }
+  .fig-col.admin { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .fig-col.admin p { color: inherit; opacity: .85; }
+}
+.mkt-svg .side-eyebrow { font-size: 10px; letter-spacing: .14em; fill: var(--muted); }
+.mkt-svg .chip rect { fill: var(--bg); stroke: var(--ink); stroke-width: 1.3; }
+.mkt-svg .chip.secondary rect { stroke: var(--muted); stroke-dasharray: 4 4; }
+.mkt-svg .chip-l { font-size: 13px; font-weight: 700; }
+.mkt-svg .chip.secondary .chip-l { fill: var(--muted); }
+.mkt-svg .chip-n { font-size: 11px; fill: var(--muted); }
+/* CZI bridge figure */
+.bridge-svg { display: block; width: 100%; height: auto; font-family: var(--font); }
+.bridge-svg text { text-anchor: middle; fill: var(--ink); }
+.bridge-svg .eyebrow { font-size: 11px; letter-spacing: .13em; fill: var(--muted); }
+.bridge-svg .end rect { fill: var(--bg); stroke: var(--ink); stroke-width: 1.5; }
+.bridge-svg .end-title { font-size: 16px; font-weight: 700; }
+.bridge-svg .end-sub { font-size: 12px; fill: var(--muted); }
+.bridge-svg .devex rect { fill: var(--lc); }
+.bridge-svg .devex .eyebrow.on-dark { fill: #fff; opacity: .8; }
+.bridge-svg .dx-title { font-size: 19px; font-weight: 700; fill: #fff; }
+.bridge-svg .dx-roles { font-size: 12px; fill: #fff; opacity: .85; }
+.bridge-svg .lead rect { fill: #fff; stroke: none; filter: drop-shadow(0 3px 6px rgba(0,0,0,.25)); }
+.bridge-svg .lead text { font-size: 17px; font-weight: 700; fill: #0f4f32; }
+.bridge-svg .built rect { fill: rgba(255,255,255,.14); stroke: rgba(255,255,255,.55); stroke-width: 1.2; }
+.bridge-svg .built text { font-size: 14px; font-weight: 700; fill: #fff; }
+.bridge-svg .br-flow { stroke: var(--lc); stroke-width: 2.5; }
+.bridge-svg #br-arrow path { fill: var(--lc); }
+.bridge-svg .flow-label { font-size: 12px; fill: var(--muted); }
+.bridge-svg .xf-link { stroke: var(--muted); stroke-width: 1.6; stroke-dasharray: 1 5; stroke-linecap: round; }
+.bridge-svg .xf rect { fill: var(--bg); stroke: var(--muted); stroke-width: 1.8; stroke-dasharray: 1 5; stroke-linecap: round; }
+.bridge-svg .xf text { font-size: 14px; font-weight: 600; }
+@media (max-width: 47.99rem) {
+  .bridge-svg { display: none; }
+  .fig-col.admin ul { margin: .6rem 0 0; padding-left: 1.2rem; font-size: .92rem; }
+}
+@media (max-width: 47.99rem) { .bridge .fig-col.admin { background: var(--lc); border-color: var(--lc); color: #fff; } }
+.bridge-svg .lead rect { fill: none; stroke: #fff; stroke-width: 1.5; filter: none; }
+.bridge-svg .lead text { font-size: 14px; font-weight: 700; fill: #fff; }
+.bridge-svg .grp-head { font-size: 14px; font-weight: 700; fill: #fff; text-decoration: underline; }
+.bridge-svg .built-sub { font-size: 11px; font-weight: 400; fill: #fff; opacity: .8; }
+.bridge-svg a:hover .built rect, .bridge-svg a:focus .built rect { fill: rgba(255,255,255,.28); }
+.bridge .fig-col.admin a { color: inherit; }
+.bridge .fig-col.admin p { margin-top: .6rem; }
+.bridge-svg a, .bridge-svg a text { text-decoration: none; border: 0; background: none; }
+.bridge-svg a .built text { text-decoration: none; }
+.bridge-svg .grp-head { text-decoration: none; }
+.bridge-svg .built .built-sub { font-weight: 400; }
+.bridge-svg .org rect { fill: #F4F1EF; stroke: none; }
+.bridge-svg .org-label { font-size: 12px; font-weight: 700; letter-spacing: .12em; fill: var(--ink); }
+.bridge-svg .end.prod rect { fill: var(--bg); stroke: var(--lc); stroke-width: 2; }
+.bridge-svg .xf text { font-size: 13px; }
+.bridge .fig-col p { margin-top: .4rem; }
+.bridge-svg .orgbox rect { fill: none; stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 6 5; }
+.bridge-svg .orgbox-label { font-size: 11px; font-weight: 700; letter-spacing: .1em; }
+.bridge-svg .orgbox-note { font-size: 12px; fill: var(--muted); }
+.bridge-svg .gate rect { fill: var(--ink); }
+.bridge-svg .gate-label { font-size: 11px; font-weight: 700; letter-spacing: .14em; fill: var(--bg); text-anchor: middle; }
+@media (max-width: 47.99rem) { .bridge .fig-col.gatecard { background: var(--ink); color: var(--bg); border-color: var(--ink); } .bridge .fig-col.gatecard p { color: inherit; opacity: .85; } }
+.bridge-svg .orgbox-label { letter-spacing: .05em; font-size: 10.5px; }
+.bridge-svg .czi rect { fill: none; stroke: var(--line); stroke-width: 1.5; }
+.bridge-svg .czi-label { font-size: 11px; font-weight: 700; letter-spacing: .12em; fill: var(--muted); }
+.bridge-svg .end.creators rect { fill: var(--gate-wash, #FFEEE5); stroke: var(--gate, #672808); stroke-width: 1.5; }
+/* split: platform box (light) */
+.bridge-svg .plat > rect { fill: var(--bg); stroke: var(--lc); stroke-width: 2.5; }
+.bridge-svg .eyebrow.pl { fill: var(--lc); font-weight: 700; }
+.bridge-svg .plat .grp-head { fill: #0f4f32; }
+.bridge-svg .plat .built rect { fill: var(--lc-wash); stroke: var(--lc); stroke-width: 1.2; }
+.bridge-svg .plat .built text { fill: #0f4f32; }
+.bridge-svg .plat .built-sub { fill: #0f4f32; opacity: .8; }
+.bridge-svg .plat a:hover .built rect, .bridge-svg .plat a:focus .built rect { fill: #d5eadd; }
+.bridge-svg .builds { stroke: var(--ink); stroke-width: 2; }
+.bridge-svg #br-arrow-k path { fill: var(--ink); }
+.bridge-svg #br-arrow-d path { fill: var(--muted); }
+.bridge-svg .builds-label { font-size: 12px; font-weight: 700; text-anchor: start; }
+@media (max-width: 47.99rem) { .bridge .fig-col.platcard { border-color: var(--lc); border-width: 2px; } }
+.bridge-svg .wk { stroke: var(--ink); stroke-width: 2; fill: none; }
+.bridge-svg .xf rect { stroke: var(--ink); stroke-dasharray: none; stroke-width: 1.2; }
+.key.wk line { stroke: var(--ink); }

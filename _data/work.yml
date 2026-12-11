@@ -1,6 +1,6 @@
 # Case studies, in the order they appear on Home and Work.
 # url:    the case study page (a file in work/). Leave "" to show the note below instead.
-# note:   shown when there's no case study (default: "Case study coming soon").
+# note:   shown instead of the metric when there is no case study or no metric (default: "Case study coming soon").
 # metric: one headline number shown on the right, with a short label.
 # featured: true → also shows on the home page (keep it to 3).
 
@@ -17,15 +17,14 @@
   featured: true
 
 - title: Launching a developer platform for AI in education
-  company: Chan Zuckerberg Initiative · Learning Commons
+  company: Chan Zuckerberg Initiative · EdTech tools
   years: 2025–2026
   summary: >-
-    Built and led an 8-person Developer Experience team (design, research,
-    engineering, technical writing) and shipped the developer platform from
-    zero in under a year.
+    Set the vision and led a 9-person DevEx team. Shipped Learning Commons'
+    platform (platform.learningcommons.org) from 0 → 1 in under a year.
   metric: "1,000"
-  metric_label: users within two months of launch
-  url: ""
+  metric_label: organic developer sign-ups within 2 months of being publicly available
+  url: /work/czi-developer-platform/
   featured: true
 
 - title: Turning a scheduling tool into STEP's flagship product
@@ -38,7 +37,7 @@
     carried STEP through the pandemic.
   metric: "73%"
   metric_label: higher B2B completion rates
-  url: ""
+  url: /work/step-coach/
   featured: true
 
 - title: Founding a daily news service for young readers
@@ -46,10 +45,10 @@
   years: 2013–2017
   summary: >-
     Daily news for students at their reading level, for parents and teachers
-    in the US and Chile. Built and led a globally distributed team, including
+    in India, Chile and the US. Built and led a globally distributed team, including
     hiring a CMO to lead B2B sales.
   metric: ""
   metric_label: ""
-  url: ""
+  url: /work/youngcurrent/
   note: Past venture
   featured: true

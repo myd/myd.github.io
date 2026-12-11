@@ -7,7 +7,7 @@
         <p class="label where">{{ w.company }} · {{ w.years }}</p>
         <p>{{ w.summary }}</p>
       </div>
-      {% if w.url != "" %}
+      {% if w.url != "" and w.metric != "" %}
       <div class="metric"><b>{{ w.metric }}</b><span>{{ w.metric_label }}</span></div>
       {% else %}
       <div class="soon">{{ w.note | default: "Case study coming soon" }}</div>
