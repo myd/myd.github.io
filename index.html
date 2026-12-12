@@ -52,6 +52,13 @@ title: Home
     {% assign featured = site.data.building | where: "featured", true %}
     {% for item in featured limit: 3 %}{% include building-card.html item=item %}{% endfor %}
   </ul>
+  {% if site.data.reading.reading.size > 0 %}
+  <div class="home-reading">
+    <p class="label">Reading now</p>
+    {% assign reading_url = '/reading/' | relative_url %}
+    {% include shelf.html books=site.data.reading.reading limit=12 link=reading_url %}
+  </div>
+  {% endif %}
 </section>
 
 <section class="t3">

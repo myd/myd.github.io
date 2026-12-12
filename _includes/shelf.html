@@ -1,0 +1,14 @@
+{% comment %} A shelf of book spines. Grey at rest; colour on hover (or as it scrolls past on touch screens).
+   include.books = list of {title, author, format}; include.limit = how many; include.small = true for the Home strip. {% endcomment %}
+{% assign spine_colors = "#ff6b4a|#1a0d08,#f2c14e|#231a04,#7fb7be|#0a2224,#e9e4d8|#1c1a14,#c4553b|#fff4ef,#3f7d6e|#effaf6,#d98ca5|#2a0f18,#5b6fb5|#f2f4ff" | split: "," %}
+{% if include.link %}<a class="shelf shelf-link" href="{{ include.link }}" aria-label="What I'm reading: {{ include.books.size }} books. See the list">{% else %}<div class="shelf{% if include.small %} shelf-sm{% endif %}" role="list" aria-label="Books I'm reading now">{% endif %}
+  {% for b in include.books limit: include.limit %}
+  {% assign tlen = b.title | size %}{% assign alen = b.author | size %}
+  {% assign ci = forloop.index0 | modulo: 8 %}{% assign pair = spine_colors[ci] | split: "|" %}
+  {% assign h = tlen | modulo: 6 | times: 8 | plus: 190 %}{% assign w = alen | modulo: 5 | times: 4 | plus: 44 %}
+  {% assign last = b.author | split: " " | last %}
+  <{% if include.link %}span{% else %}div{% endif %} class="spine"{% unless include.link %} role="listitem"{% endunless %} title="{{ b.title | escape }} by {{ b.author | escape }}" style="--sc:{{ pair[0] }};--sf:{{ pair[1] }};--h:{{ h }}px;--w:{{ w }}px">
+    <b>{{ b.title | escape }}</b><i>{{ last | escape }}</i>
+  </{% if include.link %}span{% else %}div{% endif %}>
+  {% endfor %}
+{% if include.link %}</a>{% else %}</div>{% endif %}

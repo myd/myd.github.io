@@ -1,0 +1,45 @@
+---
+layout: default
+title: What I'm reading
+permalink: /reading/
+description: The books Mydhili Bayyapunedi is reading now, and the ones she's finished.
+---
+{% assign r = site.data.reading %}
+<h1>What I'm reading</h1>
+<p class="lede">On the nightstand right now. My <a href="{{ '/building/' | relative_url }}">library holds agent</a> keeps this page up to date.</p>
+
+<section class="reading t2" data-palette="{{ site.palettes.building }}">
+  {% if r.reading.size > 0 %}
+  {% include shelf.html books=r.reading limit=20 %}
+  <h2 class="rd-h">Reading now</h2>
+  <ul class="rd-now">
+    {% for b in r.reading %}
+    <li><span class="rd-t">{{ b.title | escape }}</span><span class="rd-a">{{ b.author | escape }}</span>{% if b.format == "audio" %}<span class="rd-f">Audiobook</span>{% elsif b.format == "ebook" %}<span class="rd-f">Ebook</span>{% endif %}</li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="rd-empty">Between books right now.</p>
+  {% endif %}
+
+  {% if r.read.size > 0 %}
+  {% assign done = r.read | sort: "finished" | reverse %}
+  <div class="rd-past">
+    <h2 class="rd-h">From the past… <span class="rd-count">{{ done.size }}</span></h2>
+    {% assign cur = "" %}
+    {% for b in done %}
+      {% assign y = b.finished | slice: 0, 4 %}
+      {% if y != cur %}
+        {% unless forloop.first %}</ul>{% endunless %}
+        {% assign n = 0 %}{% for c in done %}{% assign cy = c.finished | slice: 0, 4 %}{% if cy == y %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+        <h3 class="rd-year">{{ y }} · {{ n }} book{% if n != 1 %}s{% endif %}</h3>
+        <ul class="rd-list">
+        {% assign cur = y %}
+      {% endif %}
+      <li><span class="rd-t">{{ b.title | escape }}</span><span class="rd-a">{{ b.author | escape }}</span><span class="rd-d">{{ b.finished | date: "%b %-d" }}</span></li>
+      {% if forloop.last %}</ul>{% endif %}
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if r.updated %}<p class="rd-updated">Updated {{ r.updated | date: "%B %-d, %Y" }}.</p>{% endif %}
+</section>

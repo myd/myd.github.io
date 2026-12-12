@@ -22,7 +22,7 @@
       var io = new IntersectionObserver(function (es) {
         es.forEach(function (e) { e.target.classList.toggle('is-live', e.isIntersecting); });
       }, { rootMargin: '-45% 0px -45% 0px' });
-      document.querySelectorAll('.hero,.teams,.work-list>li,.cards>li,.entries>li,.path>li,.case-body>section,.metrics>li')
+      document.querySelectorAll('.hero,.shelf,.teams,.work-list>li,.cards>li,.entries>li,.path>li,.case-body>section,.metrics>li')
         .forEach(function (r) { io.observe(r); });
     }
   </script>
