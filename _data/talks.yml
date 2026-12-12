@@ -3,6 +3,30 @@
 # date:     shown under the venue (optional).
 # featured: true → also shows on the home page (keep it to 3).
 
+- year: 2025
+  kind: Mentor
+  title: "Mentor at Lenny's mentorship program since Spring 2025"
+  venue: Lenny's community
+  meta: Lenny's community
+  date: Spring 2025 – present
+  summary: >-
+    Mentoring product managers through the mentorship program run by
+    Lenny's Newsletter's community of product people.
+  link: https://www.lennysnewsletter.com/p/community
+  featured: false
+
+- year: 2024
+  kind: Writing
+  title: "Dear PM at Waymo"
+  venue: Myd's Substack
+  date: Aug 21, 2024
+  summary: >-
+    The first in a "Dear PM" series of product notes. Written with my
+    8-year-old after riding Waymo: remember riders' preferences, add scenic
+    and multi-stop routes, and let riders record feature requests mid-ride.
+  link: https://mydh.substack.com/p/dear-pm-at-waymo
+  featured: false
+
 - year: 2020
   kind: Panelist
   title: Women in Product

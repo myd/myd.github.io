@@ -2,11 +2,43 @@
 layout: default
 title: Talks, Writing & Publications
 permalink: /talks/
-description: Talks, panels and publications by Mydhili Bayyapunedi.
+description: Talks, writing, press and publications by Mydhili Bayyapunedi.
 ---
 <h1>Talks, writing &amp; publications</h1>
-<p class="lede">Research papers, talks, panels and mentoring on product, edtech and learning.</p>
-
-<ul class="entries" style="margin-top:2rem">
-  {% for item in site.data.talks %}{% include talk-entry.html item=item %}{% endfor %}
-</ul>
+<p class="lede">Talks and panels, writing and press, and research papers on product, edtech and learning. Open any item for a short summary and the link.</p>
+{% assign talk_kinds = "Talk,Panelist,Moderator,Mentor,Video,Podcast" | split: "," %}
+{% assign writing_kinds = "Writing,Article,Press" | split: "," %}
+{% assign pub_kinds = "Paper" | split: "," %}
+<div class="tk" data-active="talks">
+  <div class="tk-tabs" role="tablist" aria-label="Sections">
+    <button type="button" role="tab" aria-selected="true" data-tab="talks">Talks</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="writing">Writing</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="pubs">Publications</button>
+  </div>
+  <div class="tk-cols">
+    <section class="tk-col" data-col="talks" aria-labelledby="tk-h-talks">
+      <h2 id="tk-h-talks">Talks &amp; mentorship</h2>
+      <ul class="tk-list">{% for item in site.data.talks %}{% if talk_kinds contains item.kind %}{% include tk-item.html item=item %}{% endif %}{% endfor %}</ul>
+    </section>
+    <section class="tk-col" data-col="writing" aria-labelledby="tk-h-writing">
+      <h2 id="tk-h-writing">Writing &amp; press</h2>
+      <ul class="tk-list">{% for item in site.data.talks %}{% if writing_kinds contains item.kind %}{% include tk-item.html item=item %}{% endif %}{% endfor %}</ul>
+    </section>
+    <section class="tk-col" data-col="pubs" aria-labelledby="tk-h-pubs">
+      <h2 id="tk-h-pubs">Publications</h2>
+      <ul class="tk-list">{% for item in site.data.talks %}{% if pub_kinds contains item.kind %}{% include tk-item.html item=item %}{% endif %}{% endfor %}</ul>
+    </section>
+  </div>
+</div>
+<script>
+(function () {
+  var tk = document.querySelector('.tk'); if (!tk) return;
+  tk.classList.add('has-tabs');
+  tk.querySelectorAll('[data-tab]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      tk.setAttribute('data-active', b.dataset.tab);
+      tk.querySelectorAll('[data-tab]').forEach(function (o) { o.setAttribute('aria-selected', o === b ? 'true' : 'false'); });
+    });
+  });
+})();
+</script>

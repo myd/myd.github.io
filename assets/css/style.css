@@ -475,3 +475,40 @@ section.t3 .entries p { display: none; }
 .bridge-svg .wk { stroke: var(--ink); stroke-width: 2; fill: none; }
 .bridge-svg .xf rect { stroke: var(--ink); stroke-dasharray: none; stroke-width: 1.2; }
 .key.wk line { stroke: var(--ink); }
+/* Home: contact gets the emphasis; the template offer is a quiet footnote. */
+.callout.touch h2 { font-size: 1.6rem; }
+.touch-links { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin-bottom: 0; }
+.template-note { margin: 2.5rem 0 0; font-size: .85rem; color: var(--muted); max-width: var(--text); }
+.template-note a { color: inherit; }
+/* ---------- Talks page: three columns on desktop, tabs on phones ---------- */
+.tk { margin-top: 2.5rem; }
+.tk-tabs { display: none; }
+.tk-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; }
+.tk-col h2 { font-size: .78rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); margin: 0 0 .5rem; padding-bottom: .6rem; border-bottom: 1px solid var(--ink); }
+.tk-list { list-style: none; margin: 0; padding: 0; }
+.tk-list li { border-bottom: 1px solid var(--line); }
+.tk-list summary { list-style: none; cursor: pointer; padding: .85rem 1.4rem .85rem 0; position: relative; }
+.tk-list summary::-webkit-details-marker { display: none; }
+.tk-list summary::after { content: "+"; position: absolute; right: 0; top: .8rem; color: var(--muted); font-size: 1.1rem; transition: transform .2s; }
+.tk-list details[open] summary::after { transform: rotate(45deg); }
+.tk-title { display: block; font-weight: 600; line-height: 1.35; }
+.tk-meta { display: block; font-size: .8rem; color: var(--muted); margin-top: .25rem; }
+.tk-list summary:hover .tk-title, .tk-list summary:focus-visible .tk-title { text-decoration: underline; text-underline-offset: 3px; }
+.tk-more { padding: 0 0 1rem; font-size: .92rem; }
+.tk-more p { margin: 0 0 .5rem; color: var(--muted); }
+.tk-date { font-size: .8rem; }
+.tk-go { font-weight: 600; }
+@media (max-width: 47.99rem) {
+  .tk-cols { grid-template-columns: 1fr; gap: 2rem; }
+  .tk.has-tabs .tk-tabs { display: flex; gap: .4rem; position: sticky; top: 0; background: var(--bg); padding: .5rem 0; z-index: 2; border-bottom: 1px solid var(--line); }
+  .tk-tabs button { flex: 1; font: inherit; font-size: .85rem; padding: .55rem .4rem; border: 1px solid var(--ink); background: var(--bg); color: var(--ink); border-radius: 999px; cursor: pointer; }
+  .tk-tabs button[aria-selected="true"] { background: var(--ink); color: var(--bg); }
+  .tk.has-tabs .tk-col { display: none; }
+  .tk.has-tabs[data-active="talks"] [data-col="talks"],
+  .tk.has-tabs[data-active="writing"] [data-col="writing"],
+  .tk.has-tabs[data-active="pubs"] [data-col="pubs"] { display: block; }
+  .tk.has-tabs .tk-col h2 { display: none; }
+}
+.tk-list li.tk-plain { padding: .85rem 0; }
+.tk-list li.tk-plain a.tk-title { color: inherit; text-decoration: none; }
+.tk-list li.tk-plain a.tk-title:hover, .tk-list li.tk-plain a.tk-title:focus-visible { text-decoration: underline; text-underline-offset: 3px; }

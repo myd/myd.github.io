@@ -1,0 +1,11 @@
+{% if include.item.kind == "Paper" %}<li><details>
+  <summary><span class="tk-title">{{ include.item.title }}</span><span class="tk-meta">{{ include.item.venue }} · {{ include.item.year }}</span></summary>
+  <div class="tk-more">{% if include.item.link != "" %}<a class="tk-go" href="{{ include.item.link }}">Read the paper →</a>{% else %}<p>No public link yet.</p>{% endif %}</div>
+</details></li>{% else %}<li><details>
+  <summary><span class="tk-title">{{ include.item.title }}</span><span class="tk-meta">{% if include.item.meta %}{{ include.item.meta }}{% else %}{{ include.item.kind }} · {{ include.item.venue }} · {{ include.item.year }}{% endif %}</span></summary>
+  <div class="tk-more">
+    {% if include.item.summary != "" %}<p>{{ include.item.summary }}</p>{% endif %}
+    {% if include.item.date != "" %}<p class="tk-date">{{ include.item.date }}</p>{% endif %}
+    {% if include.item.link != "" %}<a class="tk-go" href="{{ include.item.link }}">{% if include.item.kind == "Video" %}Watch{% else %}Read{% endif %} →</a>{% endif %}
+  </div>
+</details></li>{% endif %}
