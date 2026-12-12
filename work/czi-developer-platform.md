@@ -11,7 +11,7 @@ lede: >-
   from 0 → 1 in under a year.
 metrics:
   - { value: "9", label: "people on the Developer Experience team" }
-  - { value: "6 months", label: "from zero to launch" }
+  - { value: "6 months", label: "from start of build to debut" }
   - { value: "1,000", label: "organic sign-ups within two months of general availability" }
 facts:
   - { label: "Role", value: "Product Lead, Developer Experience" }
@@ -49,7 +49,7 @@ AI partners building tools for teachers needed those tools grounded in academic 
 ## Work I did
 
 - **Built the team.** Built Learning Commons' Developer Experience team from scratch and led its 9 people: 2 UX designers, a UX researcher, a content designer, a technical documentation designer, an engineering manager and 3 engineers. Worked with product teams, Marketing, Trust, Brand and Press/Comms on every public release.
-- **Shipped the platform from zero.** Took the developer platform, [platform.learningcommons.org](https://platform.learningcommons.org), from 0 to 1 [in under a year](https://lnkd.in/p/gEsEjN7C), debuting it at ASU+GSV in April 2026 and opening it to everyone that summer.
+- **Shipped the platform from zero.** In my first months I formed the team and launched the docs and GitHub home. We started building [platform.learningcommons.org](https://platform.learningcommons.org) in fall 2025 and debuted it at ASU+GSV in April 2026, about six months later: 0 to 1 [in under a year](https://lnkd.in/p/gEsEjN7C) from when I joined. It opened to everyone that summer.
 - **Made it the way AI partners plug in.** Supported external partners through the developer-facing launches of Anthropic's Claude for Teachers and OpenAI's launch for educators. Their teacher tools were grounded in academic standards for all 50 states.
 - **Created the Dataset Catalog.** Designed the platform's Dataset Catalog, a marketplace that connects education publishers with edtech developers. It now offers machine-readable K–12 data, from standards and skill frameworks to full curricula, from publishers such as Illustrative Mathematics, OpenSciEd and Eedi. Datasets can be open or gated.
 - **Designed gated access around trust.** Some datasets, like full curricula, are licensed by their publishers. In Q2 2026 I designed and built a request flow that protects the publisher's IP while keeping the requester informed at every step. It was ready before I left and released after:
